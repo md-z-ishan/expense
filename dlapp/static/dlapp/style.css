@@ -1,0 +1,17 @@
+/* Basic custom styles for the Expense Tracker app */
+
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+table th {
+    background-color: #e9ecef;
+}

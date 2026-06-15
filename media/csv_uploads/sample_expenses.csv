@@ -1,0 +1,7 @@
+date,user_name,category,amount,description
+2026-01-05,Alice,Food,250.00,Lunch at cafe
+2026-01-06,Bob,Travel,500.00,Bus fare
+2026-01-06,Bob,Travel,500.00,Bus fare
+2026-01-07,Charlie,Shopping,-150.00,Clothes
+2026-01-08,Diana,Bills,1200.00,
+2026-01-09,Eve,Food,300.00,Dinner

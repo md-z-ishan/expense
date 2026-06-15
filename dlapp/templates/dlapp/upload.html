@@ -1,0 +1,22 @@
+{% extends 'dlapp/base.html' %}
+
+{% block title %}Upload CSV - Expense Tracker{% endblock %}
+
+{% block content %}
+    <h2>Upload Expense CSV File</h2>
+    <p>
+        The CSV file must contain the following columns in this order:
+        <code>date, user_name, category, amount, description</code>
+    </p>
+
+    <form method="post" enctype="multipart/form-data" class="mt-3">
+        {% csrf_token %}
+
+        <div class="mb-3">
+            {{ form.csv_file.label_tag }}
+            {{ form.csv_file }}
+        </div>
+
+        <button type="submit" class="btn btn-success">Upload &amp; Process</button>
+    </form>
+{% endblock %}

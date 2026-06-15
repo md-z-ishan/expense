@@ -1,0 +1,16 @@
+{% extends 'dlapp/base.html' %}
+
+{% block title %}Home - Expense Tracker{% endblock %}
+
+{% block content %}
+    <div class="text-center py-5">
+        <h1 class="display-4">Expense Tracker</h1>
+        <p class="lead">
+            A simple Django application to upload your expense CSV file,
+            detect anomalies and view a summary dashboard.
+        </p>
+        <a href="{% url 'upload_csv' %}" class="btn btn-primary btn-lg mt-3">
+            Upload CSV File
+        </a>
+    </div>
+{% endblock %}
